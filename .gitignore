@@ -1,0 +1,8 @@
+node_modules/
+*.sqlite
+*.env
+.DS_Store
+dist/
+.env.local
+backend/node_modules copy/
+frontend/node_modules/
