@@ -5,4 +5,5 @@ node_modules/
 dist/
 .env.local
 backend/node_modules copy/
+backend/node_modules /
 frontend/node_modules/
